@@ -30,7 +30,7 @@ namespace FlottaDolgozat.Controllers
             {
                 return StatusCode(500, "Hiba történt:"+ex.Message);
             }
-        }
+        }//gerall
         [HttpGet("GetById/api/Sofor/{id}")]
         public IActionResult GetById(int id)
         {
